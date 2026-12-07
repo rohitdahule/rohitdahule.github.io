@@ -57,7 +57,7 @@ permalink: /publications/
 
 1. **Dahule R.**, Gollapalli A., Singh A. K., Saengdeejing A., Chikyow T., Sahara R., & Ohno K.,  
    *Microstructure Evolution in Ni-Al Alloys Using First-Principles Phase Field Modeling*,
-   **MRS Fall Meeting & Exhibit 2026**, Boston, MA, USA. (Abstract accepted (Poster Presentation))
+   **MRS Fall Meeting & Exhibit 2026**, Boston, MA, USA. (Poster Presentation)
 
 1. **Dahule R.**,  
    *Microstructure Prediction of Ni-Al Alloys Using First-Principles Phase Field Method*,
