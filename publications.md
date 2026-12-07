@@ -55,6 +55,11 @@ permalink: /publications/
 
 ## Conference Presentation {#conference}
 
+1. **Dahule R.**, Nakatani T., Sahara R., & Ohno K.,  
+   *First-Principles Simulations for Microstructure Prediction andSurface Stability*,
+   **17th Annual Symposium of Indian Scientists Association in Japan (ISAJ)**
+   Converging Frontier: Science and Innovation for Planetary Health, Kyoto, Japan. (Invited talk)
+
 1. **Dahule R.**, Gollapalli A., Singh A. K., Saengdeejing A., Chikyow T., Sahara R., & Ohno K.,  
    *Microstructure Evolution in Ni-Al Alloys Using First-Principles Phase Field Modeling*,
    **MRS Fall Meeting & Exhibit 2026**, Boston, MA, USA. (Poster Presentation)
