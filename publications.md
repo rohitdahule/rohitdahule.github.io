@@ -56,7 +56,7 @@ permalink: /publications/
 ## Conference Presentation {#conference}
 
 1. **Dahule R.**, Nakatani T., Sahara R., & Ohno K.,  
-   *First-Principles Simulations for Microstructure Prediction andSurface Stability*,
+   *First-Principles Simulations for Microstructure Prediction and Surface Stability*,
    **17th Annual Symposium of Indian Scientists Association in Japan (ISAJ)**
    Converging Frontier: Science and Innovation for Planetary Health, Kyoto, Japan. (Invited talk)
 
